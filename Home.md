@@ -7,3 +7,13 @@
 - [Ушаков Матвей](https://t.me/nonemoff)
 - [Сафронов Евгений](https://t.me/Rulemore)
 - [Самойлов Даниил](https://t.me/dansamoru)
+
+## Документы
+
+- [Структура репозитория](https://github.com/ZLP-studying/PTaM/wiki/)
+- [Диаграмма классов](https://github.com/ZLP-studying/PTaM/wiki/)
+- [UseCase](https://github.com/ZLP-studying/PTaM/wiki/UseCase)
+- [Doxigen](https://github.com/ZLP-studying/PTaM/wiki/Doxigen)
+- [Dockerfile](https://github.com/ZLP-studying/PTaM/wiki/Dockerfile)
+- [Стратегия тестирования](https://github.com/ZLP-studying/PTaM/wiki/)
+- [Спецификация требований](https://github.com/ZLP-studying/PTaM/wiki/)
