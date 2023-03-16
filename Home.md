@@ -10,7 +10,7 @@
 
 ## Документы
 
-- [Структура репозитория](https://github.com/ZLP-studying/PTaM/wiki/)
+- [Структура репозитория](https://github.com/ZLP-studying/PTaM/wiki/Структура-репозитория)
 - [Диаграмма классов](https://github.com/ZLP-studying/PTaM/wiki/)
 - [UseCase](https://github.com/ZLP-studying/PTaM/wiki/UseCase)
 - [Doxigen](https://github.com/ZLP-studying/PTaM/wiki/Doxigen)
