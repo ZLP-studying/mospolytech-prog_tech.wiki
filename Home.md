@@ -2,11 +2,11 @@
 
 ## Участники
 
-- [Никитин Олег](https://t.me/Nejern)
-- [Чегодаев Алексей](https://t.me/Aluhug)
-- [Ушаков Матвей](https://t.me/nonemoff)
-- [Сафронов Евгений](https://t.me/Rulemore)
-- [Самойлов Даниил](https://t.me/dansamoru)
+- [Никитин Олег](https://github.com/Nejern) - [tg](https://t.me/Nejern)
+- [Чегодаев Алексей](https://github.com/Aluhug) - [tg](https://t.me/Aluhug)
+- [Ушаков Матвей](https://github.com/nonemoff) - [tg](https://t.me/nonemoff)
+- [Сафронов Евгений](https://github.com/Rulemore) - [tg](https://t.me/Rulemore)
+- [Самойлов Даниил](https://github.com/dansamoru) - [tg](https://t.me/dansamoru)
 
 ## Документы
 
