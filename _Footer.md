@@ -1,2 +1,2 @@
-Сервер: https://github.com/ZLP-studying/mospolytech-prog_tech/blob/master/server/docs/rtf/refman.rtf \т
+Сервер: https://github.com/ZLP-studying/mospolytech-prog_tech/blob/master/server/docs/rtf/refman.rtf \n
 Клиент: https://github.com/ZLP-studying/mospolytech-prog_tech/blob/master/client/docs/rtf/refman.rtf
